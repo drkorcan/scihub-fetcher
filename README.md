@@ -1,6 +1,7 @@
-# 🎓 Sci-Hub Fetcher Skill for Gemini CLI
+# 🎓 Sci-Hub Fetcher Skill for Gemini CLI `v1.1.0`
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Version: 1.1.0](https://img.shields.io/badge/Version-1.1.0-blue.svg)](#)
 [![Python: 3.8+](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://www.python.org/)
 [![Gemini CLI: Compatible](https://img.shields.io/badge/Gemini_CLI-Compatible-brightgreen.svg)](https://github.com/google/gemini-cli)
 
